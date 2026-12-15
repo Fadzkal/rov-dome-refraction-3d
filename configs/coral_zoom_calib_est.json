@@ -1,0 +1,27 @@
+{
+  "image_width": 1024,
+  "image_height": 518,
+  "fx": 672.0,
+  "fy": 672.0,
+  "cx": 512.0,
+  "cy": 259.0,
+  "camera_model": "OPENCV",
+  "dist_coeffs": [
+    -0.16,
+    0.04,
+    0.0,
+    0.0
+  ],
+  "dome_center_m": [
+    0.006,
+    -0.004,
+    0.018
+  ],
+  "dome_radius_inner_m": 0.051,
+  "dome_thickness_m": 0.004,
+  "n_air": 1.0,
+  "n_glass": 1.49,
+  "n_water": 1.333,
+  "nominal_z_m": 1.2,
+  "notes": "ESTIMATED standard ~74-deg HFOV 16:9 underwater camera + 51mm acrylic dome profile (fx=672 @ 1024x518) since uploaded coral frames have no EXIF or checkerboard calibration."
+}

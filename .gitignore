@@ -1,0 +1,42 @@
+# Python environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Local experimental workspace & heavy outputs (hundreds of MB of frames/GLB/NPZ)
+Depth-Anything-3/workspace/
+workspace/
+gallery*/
+debug*/
+DA3HF*/
+gradio_workspace/
+eval_workspace/
+FILTER*/
+input_images*/
+*.gradio/
+outputs/
+temp*.png
+
+# Upstream demo GIF/video assets & notebooks (kept local, excluded from project GitHub repo)
+Depth-Anything-3/assets/images/
+Depth-Anything-3/assets/examples/
+Depth-Anything-3/notebooks/
+
+# Draft Word manuscripts & local scratch files
+*.docx
+~$*.docx
+scratch/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db

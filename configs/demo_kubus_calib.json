@@ -1,0 +1,28 @@
+{
+  "image_width": 640,
+  "image_height": 480,
+  "fx": 420.0,
+  "fy": 420.0,
+  "cx": 320.0,
+  "cy": 240.0,
+  "camera_model": "OPENCV",
+  "dist_coeffs": [
+    -0.2,
+    0.05,
+    0.002,
+    -0.001
+  ],
+  "dome_center_m": [
+    0.01,
+    -0.007,
+    0.022
+  ],
+  "dome_radius_inner_m": 0.051,
+  "dome_thickness_m": 0.004,
+  "n_air": 1.0,
+  "n_glass": 1.49,
+  "n_water": 1.333,
+  "nominal_z_m": 0.85,
+  "notes": "Demo ROV dome port calibration for 3D cube visualization.",
+  "dome_radius_outer_m": 0.05499999999999999
+}

@@ -1,0 +1,27 @@
+{
+  "image_width": 1024,
+  "image_height": 539,
+  "fx": 456.0,
+  "fy": 456.0,
+  "cx": 512.0,
+  "cy": 269.5,
+  "camera_model": "OPENCV",
+  "dist_coeffs": [
+    -0.16,
+    0.03,
+    0.0,
+    0.0
+  ],
+  "dome_center_m": [
+    0.005,
+    0.0,
+    0.015
+  ],
+  "dome_radius_inner_m": 0.051,
+  "dome_thickness_m": 0.004,
+  "n_air": 1.0,
+  "n_glass": 1.49,
+  "n_water": 1.333,
+  "nominal_z_m": 2.0,
+  "notes": "ESTIMATED wide-angle 16:9 (~97 deg HFOV) underwater action-cam + acrylic dome profile matching DA3 raw focal estimate (~456 px @ 1024w) because uploaded JPEGs lack EXIF and checkerboard calibration."
+}

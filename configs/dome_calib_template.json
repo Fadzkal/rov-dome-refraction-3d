@@ -1,0 +1,27 @@
+{
+  "image_width": 640,
+  "image_height": 480,
+  "camera_model": "OPENCV",
+  "fx": 420.0,
+  "fy": 420.0,
+  "cx": 320.0,
+  "cy": 240.0,
+  "dist_coeffs": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "dome_center_m": [
+    0.008,
+    -0.005,
+    0.018
+  ],
+  "dome_radius_inner_m": 0.051,
+  "dome_thickness_m": 0.004,
+  "n_air": 1.0,
+  "n_glass": 1.49,
+  "n_water": 1.333,
+  "nominal_z_m": 1.0,
+  "notes": "Template BlueROV2 640x480 acrylic dome port. Replace fx, fy, cx, cy, dist_coeffs, and dome_center_m with actual Calibmar / dome-calibrate-air values before pool evaluation."
+}
